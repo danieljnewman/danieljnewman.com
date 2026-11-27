@@ -1318,6 +1318,10 @@ footer span {
   background: #9e386c;
 }
 
+.gallery-card.tlc .overlay {
+  background: #e962a9;
+}
+
 .gallery-card.tm .overlay {
   background: #ce6d96;
 }
